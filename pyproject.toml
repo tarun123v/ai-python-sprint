@@ -1,0 +1,22 @@
+[project]
+name = "ai-python-sprint"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tarun Yadav", email = "tarun12v@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "httpx>=0.29.0",
+    "openai>=3.76.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ai-python-sprint = "ai_python_sprint:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
